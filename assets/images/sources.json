@@ -1,0 +1,168 @@
+{
+    "hero-boulangerie": {
+        "source": "IA générée (local)",
+        "license": "Propriétaire projet",
+        "bytes": 68912,
+        "width": 1440,
+        "height": 810
+    },
+    "boutique-interieur": {
+        "source": "IA générée (local)",
+        "license": "Propriétaire projet",
+        "creator": "image-generator",
+        "url": "local-ai",
+        "bytes": 63860,
+        "width": 1200,
+        "height": 900
+    },
+    "savoir-faire-petrissage": {
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "creator": "Shixart1985",
+        "title": "File:Baker woman's hands kneading bread dough.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Baker_woman%27s_hands_kneading_bread_dough.jpg/1280px-Baker_woman%27s_hands_kneading_bread_dough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 123422,
+        "width": 1200,
+        "height": 900
+    },
+    "savoir-faire-four": {
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "creator": "Visitor7",
+        "title": "File:St. Honoré Boulangerie Oven.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/St._Honor%C3%A9_Boulangerie_Oven.jpg/1280px-St._Honor%C3%A9_Boulangerie_Oven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 183946,
+        "width": 1200,
+        "height": 900
+    },
+    "petit-dejeuner-table": {
+        "source": "Wikimedia Commons",
+        "license": "CC",
+        "title": "Fuel for brides (breakfast brioche & hot chocolate)",
+        "bytes": 77058,
+        "width": 1200,
+        "height": 900
+    },
+    "vitrine-patisseries": {
+        "source": "Openverse/flickr",
+        "license": "by-sa",
+        "creator": "avlxyz",
+        "title": "cakes fresh from the kitchen - noisette",
+        "url": "https://live.staticflickr.com/2422/3577229611_3a3235458a_b.jpg",
+        "bytes": 63860,
+        "width": 1200,
+        "height": 900
+    },
+    "croissant-beurre": {
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "creator": "SKopp",
+        "title": "File:Croissant, cross section.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Croissant%2C_cross_section.jpg/1280px-Croissant%2C_cross_section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 47312,
+        "width": 900,
+        "height": 675
+    },
+    "tarte-citron-meringuee": {
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "creator": "Jeangagnon",
+        "title": "File:Tarte au citron 05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tarte_au_citron_05.jpg/1280px-Tarte_au_citron_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 78294,
+        "width": 900,
+        "height": 675
+    },
+    "gateau-fraisier-vanille": {
+        "source": "Wikimedia Commons",
+        "license": "CC",
+        "title": "File:Crostata con crema e fragole.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Crostata_con_crema_e_fragole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "bytes": 83392,
+        "width": 900,
+        "height": 675
+    },
+    "sandwich-focaccia-legumes": {
+        "source": "Wikimedia Commons",
+        "license": "CC",
+        "title": "File:A homemade rosemary focaccia baked in the United States.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/A_homemade_rosemary_focaccia_baked_in_the_United_States.jpg/1280px-A_homemade_rosemary_focaccia_baked_in_the_United_States.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 232840,
+        "width": 900,
+        "height": 675
+    },
+    "pain-campagne-levain": {
+        "source": "Openverse/flickr (reframed)",
+        "license": "CC",
+        "creator": "treehouse1977",
+        "url": "reframed-from-hero-sourdough",
+        "bytes": 190448,
+        "width": 900,
+        "height": 675
+    },
+    "baguette-tradition": {
+        "source": "Openverse/flickr (reframed)",
+        "license": "CC",
+        "creator": "Nicola since 1972",
+        "url": "reframed-from-handmade-baguettes",
+        "bytes": 64570,
+        "width": 1200,
+        "height": 900
+    },
+    "pain-seigle-noix": {
+        "source": "Wikimedia Commons",
+        "license": "CC",
+        "title": "File:100% Rye Bread (5752657009).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/100%25_Rye_Bread_%285752657009%29.jpg/1280px-100%25_Rye_Bread_%285752657009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 86632,
+        "width": 900,
+        "height": 675
+    },
+    "pain-chocolat": {
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "creator": "Luc Viatour",
+        "title": "File:Pain au chocolat Luc Viatour.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pain_au_chocolat_Luc_Viatour.jpg/1280px-Pain_au_chocolat_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 130532,
+        "width": 900,
+        "height": 675
+    },
+    "paris-brest-noisette": {
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "creator": "Camelia.boban",
+        "title": "File:Dessert Paris brest in Rome.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Dessert_Paris_brest_in_Rome.jpg/1280px-Dessert_Paris_brest_in_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 88776,
+        "width": 900,
+        "height": 675
+    },
+    "entremet-chocolat-noisette": {
+        "source": "Wikimedia Commons",
+        "license": "CC",
+        "title": "File:Caramel Chocolate Tart (38380007766).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Caramel_Chocolate_Tart_%2838380007766%29.jpg/1280px-Caramel_Chocolate_Tart_%2838380007766%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 53222,
+        "width": 900,
+        "height": 675
+    },
+    "sandwich-baguette-poulet": {
+        "source": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "creator": "lazy fri13th",
+        "title": "File:Jambon-beurre.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jambon-beurre.jpg/1280px-Jambon-beurre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "bytes": 113192,
+        "width": 900,
+        "height": 675
+    },
+    "baguette-graines": {
+        "source": "Wikimedia Commons",
+        "license": "CC",
+        "title": "Seeded artisan breads (cropped)",
+        "bytes": 213564,
+        "width": 900,
+        "height": 675
+    }
+}
